@@ -1,5 +1,5 @@
 # Customer Segmentation Using RFM Analysis and K-Means Clustering
-🚀 **Live Interactive App:** [Open Streamlit Application]([https://streamlit.app](https://rfm-kmeans-clustering.streamlit.app/))
+🚀 **Live Interactive App:**([https://streamlit.app](https://rfm-kmeans-clustering.streamlit.app/))
 
 **Academic Capstone Project | AI for Business Track | NTI**
 
