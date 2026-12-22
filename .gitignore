@@ -1,0 +1,14 @@
+# Raw dataset files
+*.xlsx
+*.zip
+online_retail_data/
+
+# Python & Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments & IDE settings
+venv/
+.venv/
+.vscode/
